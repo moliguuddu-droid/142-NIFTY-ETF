@@ -1,0 +1,8 @@
+{
+  "appId": "com.nifty.etf142",
+  "appName": "142 NIFTY ETF",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
